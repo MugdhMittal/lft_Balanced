@@ -1,0 +1,23 @@
+LFT_Augmented_Fatnode PAD_LFT_Augmented_Fatnode arbel_int_bst_lf blelloch_ext_btree_lf brown_ext_chromatic_augment_lf brown_ext_chromatic_delegateDouble_lf brown_ext_chromatic_delegateSingle_lf brown_ext_chromatic_delegateSinglev2_lf brown_ext_chromatic_lf ellen_augmented_ext_bst_lf ellen_ext_bst_lf fatorou_ext_bst_delegate_lf wei_ext_vcas_bst_lf
+g++ ./main.cpp -o LFT_SWEEP_PC_20261229_230920/build_pad_50/PAD_LFT_Augmented_Fatnode.debra -I../ds/PAD_LFT_Augmented_Fatnode -DDS_TYPENAME=PAD_LFT_Augmented_Fatnode -DRECLAIM_TYPE=debra -DDEBRA_NODE_RETIRE -DUSE_LIBNUMA -DNDEBUG -fopenmp -O3 -DDEBRA_ORIGINAL_FREE -DDEBRA_ORIGINAL_FREE -DMAX_THREADS_POW2=512 -DCPU_FREQ_GHZ=2.1  -DMEMORY_STATS=if\(1\) -DMEMORY_STATS2=if\(0\) -std=c++17 -mcx16 -gdwarf -fno-omit-frame-pointer -DFATNODE_ARRAY_SIZE=50 -lnuma -L../lib -I./ -I../ `find ../common -type d | sed s/^/-I/` -lpthread -ldl -mrtm
+./main.cpp:106:21: note: ‘#pragma message: Using xoshiro256++ Generator (default)’
+  106 |     #pragma message "Using xoshiro256++ Generator (default)"
+      |                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from ./main.cpp:114:
+./keygen.h: In constructor ‘KeyGeneratorZipfData::KeyGeneratorZipfData(int, double)’:
+./keygen.h:104:28: warning: ‘void std::random_shuffle(_RAIter, _RAIter) [with _RAIter = double*]’ is deprecated: use 'std::shuffle' instead [-Wdeprecated-declarations]
+  104 |         std::random_shuffle(probs + 1, probs + maxKey);
+      |         ~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /usr/include/c++/13/algorithm:61,
+                 from /usr/include/c++/13/parallel/algorithm:34,
+                 from ./main.cpp:18:
+/usr/include/c++/13/bits/stl_algo.h:4581:5: note: declared here
+ 4581 |     random_shuffle(_RandomAccessIterator __first, _RandomAccessIterator __last)
+      |     ^~~~~~~~~~~~~~
+./keygen.h: In constructor ‘ZipfRejectionInversionSamplerData::ZipfRejectionInversionSamplerData(int)’:
+./keygen.h:170:28: warning: ‘void std::random_shuffle(_RAIter, _RAIter) [with _RAIter = int*]’ is deprecated: use 'std::shuffle' instead [-Wdeprecated-declarations]
+  170 |         std::random_shuffle(mapping + 1, mapping + maxkey);
+      |         ~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/c++/13/bits/stl_algo.h:4581:5: note: declared here
+ 4581 |     random_shuffle(_RandomAccessIterator __first, _RandomAccessIterator __last)
+      |     ^~~~~~~~~~~~~~

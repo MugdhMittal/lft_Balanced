@@ -1,0 +1,119 @@
+server_clock=rdtsc
+REALTIME_MAIN_START_PERF_FORMAT=16480.549360142
+REALTIME_MAIN_START_GET_SERVER_CLOCK=23017816912470
+binary=LFT_SWEEP_PC_20261229_230920/bin/pad_500
+DS_TYPENAME=PAD_LFT_Augmented_Fatnode
+FIND_FUNC=FIND_FUNC
+INSERT_FUNC=insertIfAbsent
+ERASE_FUNC=ERASE_FUNC
+RQ_FUNC=RQ_FUNC
+RECLAIM=reclaimer_debra
+ALLOC=allocator_new
+POOL=pool_none
+MAX_THREADS_POW2=512
+CPU_FREQ_GHZ=2.1
+MILLIS_TO_RUN=3000
+INS_FRAC=25
+DEL_FRAC=25
+RQ=0
+RANK=0
+SELECT=0
+RQSIZE=0
+MAXKEY=50000
+IS_SPARSE=0
+PREFILL_THREADS=12
+DESIRED_PREFILL_SIZE=-1
+TOTAL_THREADS=16
+WORK_THREADS=16
+RQ_THREADS=0
+distribution=0
+ZIPF_PARAM=0
+QUERY_TEST_TYPE=-rq
+INS_DEL_FRAC=25.0 25.0
+PREFILL_TYPE=PREFILL_MIXED
+PREFILL_HYBRID_MIN_MS=1000
+PREFILL_HYBRID_MAX_MS=300000
+sizes: node=64 descriptor=64
+ACTUAL_THREAD_BINDINGS=-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+
+
+Info: prefilling using UPDATES (ins & del).
+ finished prefilling round 0 with ds size: 3024 total elapsed time 0.403s
+pref_round_size=3024
+ finished prefilling round 1 with ds size: 6663 total elapsed time 0.812s
+pref_round_size=6663
+ finished prefilling round 2 with ds size: 9931 total elapsed time 1.222s
+pref_round_size=9931
+ finished prefilling round 3 with ds size: 12577 total elapsed time 1.632s
+pref_round_size=12577
+ finished prefilling round 4 with ds size: 14815 total elapsed time 2.035s
+pref_round_size=14815
+ finished prefilling round 5 with ds size: 16710 total elapsed time 2.439s
+pref_round_size=16710
+ finished prefilling round 6 with ds size: 18339 total elapsed time 2.842s
+pref_round_size=18339
+ finished prefilling round 7 with ds size: 19677 total elapsed time 3.245s
+pref_round_size=19677
+ finished prefilling round 8 with ds size: 20776 total elapsed time 3.648s
+pref_round_size=20776
+ finished prefilling round 9 with ds size: 21538 total elapsed time 4.055s
+pref_round_size=21538
+ finished prefilling round 10 with ds size: 22351 total elapsed time 4.458s
+pref_round_size=22351
+ finished prefilling round 11 with ds size: 23000 total elapsed time 4.862s
+pref_round_size=23000
+ finished prefilling round 12 with ds size: 23318 total elapsed time 5.265s
+pref_round_size=23318
+ finished prefilling round 13 with ds size: 23777 total elapsed time 5.673s
+pref_round_size=23777
+ finished prefilling round 14 with ds size: 24136 total elapsed time 6.082s
+pref_round_size=24136
+ finished prefilling round 15 with ds size: 24331 total elapsed time 6.485s
+pref_round_size=24331
+finished prefilling to size 24524 for expected size 25000 keysum=610530778, performing 200203 updates; total_prefilling_elapsed_ms=400 ms)
+pref_size=24524
+pref_millis=400
+prefill_elapsed_ms=6905
+14pad_fat_node_tIxPvE_object_size=64
+14pad_fat_node_tIxPvE_allocated_count=187833
+14pad_fat_node_tIxPvE_allocated_size=12.0213MB
+14pad_fat_node_tIxPvE_get_from_pool=0
+14pad_fat_node_tIxPvE_deallocated=138782
+14pad_fat_node_tIxPvE_limbo_count=0
+14pad_fat_node_tIxPvE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=132
+
+15pad_fat_block_tIxE_object_size=32128
+15pad_fat_block_tIxE_allocated_count=76584
+15pad_fat_block_tIxE_allocated_size=2460.49MB
+15pad_fat_block_tIxE_get_from_pool=0
+15pad_fat_block_tIxE_deallocated=27705
+15pad_fat_block_tIxE_limbo_count=0
+15pad_fat_block_tIxE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=0
+
+22pad_fat_leaf_version_tIxE_object_size=40
+22pad_fat_leaf_version_tIxE_allocated_count=125222
+22pad_fat_leaf_version_tIxE_allocated_size=5.00888MB
+22pad_fat_leaf_version_tIxE_get_from_pool=0
+22pad_fat_leaf_version_tIxE_deallocated=32179
+22pad_fat_leaf_version_tIxE_limbo_count=0
+22pad_fat_leaf_version_tIxE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=0
+
+14pad_fat_info_tIxPvE_object_size=64
+14pad_fat_info_tIxPvE_allocated_count=100415
+14pad_fat_info_tIxPvE_allocated_size=6.42656MB
+14pad_fat_info_tIxPvE_get_from_pool=0
+14pad_fat_info_tIxPvE_deallocated=100415
+14pad_fat_info_tIxPvE_limbo_count=0
+14pad_fat_info_tIxPvE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=0
+terminate called recursively
+terminate called recursively
+terminate called recursively
+timeout: the monitored command dumped core

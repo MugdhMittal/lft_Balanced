@@ -1,0 +1,103 @@
+server_clock=rdtsc
+REALTIME_MAIN_START_PERF_FORMAT=24694.860964806
+REALTIME_MAIN_START_GET_SERVER_CLOCK=34733766511880
+binary=LFT_SWEEP_PC_20261229_230920/bin/pad_500
+DS_TYPENAME=PAD_LFT_Augmented_Fatnode
+FIND_FUNC=FIND_FUNC
+INSERT_FUNC=insertIfAbsent
+ERASE_FUNC=ERASE_FUNC
+RQ_FUNC=RQ_FUNC
+RECLAIM=reclaimer_debra
+ALLOC=allocator_new
+POOL=pool_none
+MAX_THREADS_POW2=512
+CPU_FREQ_GHZ=2.1
+MILLIS_TO_RUN=3000
+INS_FRAC=1
+DEL_FRAC=1
+RQ=0
+RANK=0
+SELECT=0
+RQSIZE=0
+MAXKEY=100000
+IS_SPARSE=0
+PREFILL_THREADS=12
+DESIRED_PREFILL_SIZE=-1
+TOTAL_THREADS=8
+WORK_THREADS=8
+RQ_THREADS=0
+distribution=0
+ZIPF_PARAM=0
+QUERY_TEST_TYPE=-rq
+INS_DEL_FRAC=1.0 1.0
+PREFILL_TYPE=PREFILL_MIXED
+PREFILL_HYBRID_MIN_MS=1000
+PREFILL_HYBRID_MAX_MS=300000
+sizes: node=64 descriptor=64
+ACTUAL_THREAD_BINDINGS=-1,-1,-1,-1,-1,-1,-1,-1
+
+
+Info: prefilling using UPDATES (ins & del).
+ finished prefilling round 0 with ds size: 3202 total elapsed time 0.406s
+pref_round_size=3202
+ finished prefilling round 1 with ds size: 7156 total elapsed time 0.814s
+pref_round_size=7156
+ finished prefilling round 2 with ds size: 10961 total elapsed time 1.217s
+pref_round_size=10961
+ finished prefilling round 3 with ds size: 14551 total elapsed time 1.625s
+pref_round_size=14551
+ finished prefilling round 4 with ds size: 17423 total elapsed time 2.028s
+pref_round_size=17423
+ finished prefilling round 5 with ds size: 20264 total elapsed time 2.438s
+pref_round_size=20264
+ finished prefilling round 6 with ds size: 22828 total elapsed time 2.846s
+pref_round_size=22828
+ finished prefilling round 7 with ds size: 25331 total elapsed time 3.255s
+pref_round_size=25331
+ finished prefilling round 8 with ds size: 27561 total elapsed time 3.661s
+pref_round_size=27561
+ finished prefilling round 9 with ds size: 29731 total elapsed time 4.065s
+pref_round_size=29731
+ finished prefilling round 10 with ds size: 31536 total elapsed time 4.47s
+pref_round_size=31536
+ finished prefilling round 11 with ds size: 33242 total elapsed time 4.874s
+pref_round_size=33242
+ finished prefilling round 12 with ds size: 34894 total elapsed time 5.278s
+pref_round_size=34894
+ finished prefilling round 13 with ds size: 36316 total elapsed time 5.688s
+pref_round_size=36316
+ finished prefilling round 14 with ds size: 37502 total elapsed time 6.099s
+pref_round_size=37502
+ finished prefilling round 15 with ds size: 38627 total elapsed time 6.504s
+pref_round_size=38627
+ finished prefilling round 16 with ds size: 39734 total elapsed time 6.908s
+pref_round_size=39734
+ finished prefilling round 17 with ds size: 40672 total elapsed time 7.319s
+pref_round_size=40672
+ finished prefilling round 18 with ds size: 41702 total elapsed time 7.732s
+pref_round_size=41702
+ finished prefilling round 19 with ds size: 42679 total elapsed time 8.144s
+pref_round_size=42679
+ finished prefilling round 20 with ds size: 43538 total elapsed time 8.553s
+pref_round_size=43538
+ finished prefilling round 21 with ds size: 44359 total elapsed time 8.968s
+pref_round_size=44359
+ finished prefilling round 22 with ds size: 45190 total elapsed time 9.388s
+pref_round_size=45190
+ finished prefilling round 23 with ds size: 45796 total elapsed time 9.797s
+pref_round_size=45796
+ finished prefilling round 24 with ds size: 46376 total elapsed time 10.205s
+pref_round_size=46376
+ finished prefilling round 25 with ds size: 46898 total elapsed time 10.61s
+pref_round_size=46898
+ finished prefilling round 26 with ds size: 47412 total elapsed time 11.015s
+pref_round_size=47412
+ finished prefilling round 27 with ds size: 47841 total elapsed time 11.426s
+pref_round_size=47841
+ finished prefilling round 28 with ds size: 48056 total elapsed time 11.831s
+pref_round_size=48056
+terminate called after throwing an instance of 'std::bad_alloc'
+terminate called recursively
+terminate called recursively
+terminate called recursively
+timeout: the monitored command dumped core

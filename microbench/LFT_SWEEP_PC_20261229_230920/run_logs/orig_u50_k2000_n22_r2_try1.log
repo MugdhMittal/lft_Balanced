@@ -1,0 +1,75 @@
+server_clock=rdtsc
+REALTIME_MAIN_START_PERF_FORMAT=18267.868496362
+REALTIME_MAIN_START_GET_SERVER_CLOCK=25567043442396
+binary=LFT_SWEEP_PC_20261229_230920/bin/orig
+DS_TYPENAME=ellen_augmented_ext_bst_lf
+FIND_FUNC=FIND_FUNC
+INSERT_FUNC=insertIfAbsent
+ERASE_FUNC=ERASE_FUNC
+RQ_FUNC=RQ_FUNC
+RECLAIM=reclaimer_debra
+ALLOC=allocator_new
+POOL=pool_none
+MAX_THREADS_POW2=512
+CPU_FREQ_GHZ=2.1
+MILLIS_TO_RUN=3000
+INS_FRAC=50
+DEL_FRAC=50
+RQ=0
+RANK=0
+SELECT=0
+RQSIZE=0
+MAXKEY=2000
+IS_SPARSE=0
+PREFILL_THREADS=12
+DESIRED_PREFILL_SIZE=-1
+TOTAL_THREADS=22
+WORK_THREADS=22
+RQ_THREADS=0
+distribution=0
+ZIPF_PARAM=0
+QUERY_TEST_TYPE=-rq
+INS_DEL_FRAC=50.0 50.0
+PREFILL_TYPE=PREFILL_MIXED
+PREFILL_HYBRID_MIN_MS=1000
+PREFILL_HYBRID_MAX_MS=300000
+sizes: node=48 descriptor=64
+ACTUAL_THREAD_BINDINGS=-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+
+
+Info: prefilling using UPDATES (ins & del).
+finished prefilling to size 1013 for expected size 1000 keysum=1012141, performing 238007 updates; total_prefilling_elapsed_ms=401 ms)
+pref_size=1013
+pref_millis=401
+prefill_elapsed_ms=429
+6node_tIxPvE_object_size=48
+6node_tIxPvE_allocated_count=180603
+6node_tIxPvE_allocated_size=8.66894MB
+6node_tIxPvE_get_from_pool=0
+6node_tIxPvE_deallocated=178574
+6node_tIxPvE_limbo_count=0
+6node_tIxPvE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=121
+
+9version_tIxE_object_size=32
+9version_tIxE_allocated_count=3970908
+9version_tIxE_allocated_size=127.069MB
+9version_tIxE_get_from_pool=0
+9version_tIxE_deallocated=3959576
+9version_tIxE_limbo_count=0
+9version_tIxE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=0
+
+6info_tIxPvE_object_size=64
+6info_tIxPvE_allocated_count=119290
+6info_tIxPvE_allocated_size=7.63456MB
+6info_tIxPvE_get_from_pool=0
+6info_tIxPvE_deallocated=119290
+6info_tIxPvE_limbo_count=0
+6info_tIxPvE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=0
+malloc(): unaligned fastbin chunk detected
+timeout: the monitored command dumped core

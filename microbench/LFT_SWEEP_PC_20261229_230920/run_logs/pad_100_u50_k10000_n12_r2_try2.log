@@ -1,0 +1,119 @@
+server_clock=rdtsc
+REALTIME_MAIN_START_PERF_FORMAT=18831.912286364
+REALTIME_MAIN_START_GET_SERVER_CLOCK=26371530663101
+binary=LFT_SWEEP_PC_20261229_230920/bin/pad_100
+DS_TYPENAME=PAD_LFT_Augmented_Fatnode
+FIND_FUNC=FIND_FUNC
+INSERT_FUNC=insertIfAbsent
+ERASE_FUNC=ERASE_FUNC
+RQ_FUNC=RQ_FUNC
+RECLAIM=reclaimer_debra
+ALLOC=allocator_new
+POOL=pool_none
+MAX_THREADS_POW2=512
+CPU_FREQ_GHZ=2.1
+MILLIS_TO_RUN=3000
+INS_FRAC=50
+DEL_FRAC=50
+RQ=0
+RANK=0
+SELECT=0
+RQSIZE=0
+MAXKEY=10000
+IS_SPARSE=0
+PREFILL_THREADS=12
+DESIRED_PREFILL_SIZE=-1
+TOTAL_THREADS=12
+WORK_THREADS=12
+RQ_THREADS=0
+distribution=0
+ZIPF_PARAM=0
+QUERY_TEST_TYPE=-rq
+INS_DEL_FRAC=50.0 50.0
+PREFILL_TYPE=PREFILL_MIXED
+PREFILL_HYBRID_MIN_MS=1000
+PREFILL_HYBRID_MAX_MS=300000
+sizes: node=64 descriptor=64
+ACTUAL_THREAD_BINDINGS=-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+
+
+Info: prefilling using UPDATES (ins & del).
+ finished prefilling round 0 with ds size: 4739 total elapsed time 0.428s
+pref_round_size=4739
+finished prefilling to size 5063 for expected size 5000 keysum=25161658, performing 255919 updates; total_prefilling_elapsed_ms=400 ms)
+pref_size=5063
+pref_millis=400
+prefill_elapsed_ms=856
+14pad_fat_node_tIxPvE_object_size=64
+14pad_fat_node_tIxPvE_allocated_count=199968
+14pad_fat_node_tIxPvE_allocated_size=12.798MB
+14pad_fat_node_tIxPvE_get_from_pool=0
+14pad_fat_node_tIxPvE_deallocated=189839
+14pad_fat_node_tIxPvE_limbo_count=0
+14pad_fat_node_tIxPvE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=256
+
+15pad_fat_block_tIxE_object_size=6528
+15pad_fat_block_tIxE_allocated_count=146257
+15pad_fat_block_tIxE_allocated_size=954.766MB
+15pad_fat_block_tIxE_get_from_pool=0
+15pad_fat_block_tIxE_deallocated=138377
+15pad_fat_block_tIxE_limbo_count=0
+15pad_fat_block_tIxE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=0
+
+22pad_fat_leaf_version_tIxE_object_size=40
+22pad_fat_leaf_version_tIxE_allocated_count=133312
+22pad_fat_leaf_version_tIxE_allocated_size=5.33248MB
+22pad_fat_leaf_version_tIxE_get_from_pool=0
+22pad_fat_leaf_version_tIxE_deallocated=122436
+22pad_fat_leaf_version_tIxE_limbo_count=0
+22pad_fat_leaf_version_tIxE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=0
+
+14pad_fat_info_tIxPvE_object_size=64
+14pad_fat_info_tIxPvE_allocated_count=128028
+14pad_fat_info_tIxPvE_allocated_size=8.19379MB
+14pad_fat_info_tIxPvE_get_from_pool=0
+14pad_fat_info_tIxPvE_deallocated=128028
+14pad_fat_info_tIxPvE_limbo_count=0
+14pad_fat_info_tIxPvE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=0
+
+main thread: starting timer...
+
+###############################################################################
+################################ BEGIN RUNNING ################################
+###############################################################################
+
+REALTIME_START_PERF_FORMAT=18832.813368710
+REALTIME_START_GET_SERVER_CLOCK=26372815865199
+REALTIME_END_PERF_FORMAT=18835.813490085
+REALTIME_END_GET_SERVER_CLOCK=26377094908720
+
+###############################################################################
+################################## TIME IS UP #################################
+###############################################################################
+
+joining threads...
+###############################################################################
+################################# END RUNNING #################################
+###############################################################################
+
+3.1s
+PRODUCING OUTPUT
+14pad_fat_node_tIxPvE_object_size=64
+14pad_fat_node_tIxPvE_allocated_count=2997966
+14pad_fat_node_tIxPvE_allocated_size=191.87MB
+14pad_fat_node_tIxPvE_get_from_pool=0
+14pad_fat_node_tIxPvE_deallocated=2988039
+14pad_fat_node_tIxPvE_limbo_count=0
+14pad_fat_node_tIxPvE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=4046
+REALTIME_MAIN_END_PERF_FORMAT=18835.947424944
+REALTIME_MAIN_END_GET_SERVER_CLOCK=26377285938801

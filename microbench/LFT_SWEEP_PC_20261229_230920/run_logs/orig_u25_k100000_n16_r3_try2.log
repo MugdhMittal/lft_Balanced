@@ -1,0 +1,136 @@
+server_clock=rdtsc
+REALTIME_MAIN_START_PERF_FORMAT=27891.13589846
+REALTIME_MAIN_START_GET_SERVER_CLOCK=39292391149863
+binary=LFT_SWEEP_PC_20261229_230920/bin/orig
+DS_TYPENAME=ellen_augmented_ext_bst_lf
+FIND_FUNC=FIND_FUNC
+INSERT_FUNC=insertIfAbsent
+ERASE_FUNC=ERASE_FUNC
+RQ_FUNC=RQ_FUNC
+RECLAIM=reclaimer_debra
+ALLOC=allocator_new
+POOL=pool_none
+MAX_THREADS_POW2=512
+CPU_FREQ_GHZ=2.1
+MILLIS_TO_RUN=3000
+INS_FRAC=25
+DEL_FRAC=25
+RQ=0
+RANK=0
+SELECT=0
+RQSIZE=0
+MAXKEY=100000
+IS_SPARSE=0
+PREFILL_THREADS=12
+DESIRED_PREFILL_SIZE=-1
+TOTAL_THREADS=16
+WORK_THREADS=16
+RQ_THREADS=0
+distribution=0
+ZIPF_PARAM=0
+QUERY_TEST_TYPE=-rq
+INS_DEL_FRAC=25.0 25.0
+PREFILL_TYPE=PREFILL_MIXED
+PREFILL_HYBRID_MIN_MS=1000
+PREFILL_HYBRID_MAX_MS=300000
+sizes: node=48 descriptor=64
+ACTUAL_THREAD_BINDINGS=-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+
+
+Info: prefilling using UPDATES (ins & del).
+ finished prefilling round 0 with ds size: 44058 total elapsed time 0.415s
+pref_round_size=44058
+finished prefilling to size 49481 for expected size 50000 keysum=2468992183, performing 450043 updates; total_prefilling_elapsed_ms=400 ms)
+pref_size=49481
+pref_millis=400
+prefill_elapsed_ms=840
+6node_tIxPvE_object_size=48
+6node_tIxPvE_allocated_count=412044
+6node_tIxPvE_allocated_size=19.7781MB
+6node_tIxPvE_get_from_pool=0
+6node_tIxPvE_deallocated=313079
+6node_tIxPvE_limbo_count=0
+6node_tIxPvE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=323
+
+9version_tIxE_object_size=32
+9version_tIxE_allocated_count=10769526
+9version_tIxE_allocated_size=344.625MB
+9version_tIxE_get_from_pool=0
+9version_tIxE_deallocated=10659507
+9version_tIxE_limbo_count=0
+9version_tIxE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=0
+
+6info_tIxPvE_object_size=64
+6info_tIxPvE_allocated_count=225176
+6info_tIxPvE_allocated_size=14.4113MB
+6info_tIxPvE_get_from_pool=0
+6info_tIxPvE_deallocated=225176
+6info_tIxPvE_limbo_count=0
+6info_tIxPvE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=0
+
+main thread: starting timer...
+
+###############################################################################
+################################ BEGIN RUNNING ################################
+###############################################################################
+
+REALTIME_START_PERF_FORMAT=27891.900911379
+REALTIME_START_GET_SERVER_CLOCK=39293656725299
+REALTIME_END_PERF_FORMAT=27894.901045022
+REALTIME_END_GET_SERVER_CLOCK=39297935778262
+
+###############################################################################
+################################## TIME IS UP #################################
+###############################################################################
+
+joining threads...
+###############################################################################
+################################# END RUNNING #################################
+###############################################################################
+
+3s
+PRODUCING OUTPUT
+6node_tIxPvE_object_size=48
+6node_tIxPvE_allocated_count=3315093
+6node_tIxPvE_allocated_size=159.124MB
+6node_tIxPvE_get_from_pool=0
+6node_tIxPvE_deallocated=3214962
+6node_tIxPvE_limbo_count=0
+6node_tIxPvE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=4248
+
+9version_tIxE_object_size=32
+9version_tIxE_allocated_count=104050263
+9version_tIxE_allocated_size=3329.61MB
+9version_tIxE_get_from_pool=0
+9version_tIxE_deallocated=103934577
+9version_tIxE_limbo_count=0
+9version_tIxE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=0
+
+6info_tIxPvE_object_size=64
+6info_tIxPvE_allocated_count=2159923
+6info_tIxPvE_allocated_size=138.235MB
+6info_tIxPvE_get_from_pool=0
+6info_tIxPvE_deallocated=2159923
+6info_tIxPvE_limbo_count=0
+6info_tIxPvE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=0
+
+
+log_histogram_of_none_limbo_reclamation_event_size_full_data=1:0
+    [2^00, 2^01]: 0
+sum_limbo_reclamation_event_size_total=
+count_limbo_reclamation_event_size_by_thread=
+count_limbo_reclamation_event_size_total=
+sum_limbo_reclamation_event_count_total=188334
+sum_limbo_object_frees_total=90544451

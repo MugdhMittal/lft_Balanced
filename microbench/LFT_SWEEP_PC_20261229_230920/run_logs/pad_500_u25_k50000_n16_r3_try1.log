@@ -1,0 +1,118 @@
+server_clock=rdtsc
+REALTIME_MAIN_START_PERF_FORMAT=26708.933187111
+REALTIME_MAIN_START_GET_SERVER_CLOCK=37606407551779
+binary=LFT_SWEEP_PC_20261229_230920/bin/pad_500
+DS_TYPENAME=PAD_LFT_Augmented_Fatnode
+FIND_FUNC=FIND_FUNC
+INSERT_FUNC=insertIfAbsent
+ERASE_FUNC=ERASE_FUNC
+RQ_FUNC=RQ_FUNC
+RECLAIM=reclaimer_debra
+ALLOC=allocator_new
+POOL=pool_none
+MAX_THREADS_POW2=512
+CPU_FREQ_GHZ=2.1
+MILLIS_TO_RUN=3000
+INS_FRAC=25
+DEL_FRAC=25
+RQ=0
+RANK=0
+SELECT=0
+RQSIZE=0
+MAXKEY=50000
+IS_SPARSE=0
+PREFILL_THREADS=12
+DESIRED_PREFILL_SIZE=-1
+TOTAL_THREADS=16
+WORK_THREADS=16
+RQ_THREADS=0
+distribution=0
+ZIPF_PARAM=0
+QUERY_TEST_TYPE=-rq
+INS_DEL_FRAC=25.0 25.0
+PREFILL_TYPE=PREFILL_MIXED
+PREFILL_HYBRID_MIN_MS=1000
+PREFILL_HYBRID_MAX_MS=300000
+sizes: node=64 descriptor=64
+ACTUAL_THREAD_BINDINGS=-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+
+
+Info: prefilling using UPDATES (ins & del).
+ finished prefilling round 0 with ds size: 2691 total elapsed time 0.411s
+pref_round_size=2691
+ finished prefilling round 1 with ds size: 6220 total elapsed time 0.821s
+pref_round_size=6220
+ finished prefilling round 2 with ds size: 9285 total elapsed time 1.229s
+pref_round_size=9285
+ finished prefilling round 3 with ds size: 12027 total elapsed time 1.633s
+pref_round_size=12027
+ finished prefilling round 4 with ds size: 14232 total elapsed time 2.041s
+pref_round_size=14232
+ finished prefilling round 5 with ds size: 16046 total elapsed time 2.449s
+pref_round_size=16046
+ finished prefilling round 6 with ds size: 17690 total elapsed time 2.864s
+pref_round_size=17690
+ finished prefilling round 7 with ds size: 19100 total elapsed time 3.27s
+pref_round_size=19100
+ finished prefilling round 8 with ds size: 20280 total elapsed time 3.683s
+pref_round_size=20280
+ finished prefilling round 9 with ds size: 21319 total elapsed time 4.089s
+pref_round_size=21319
+ finished prefilling round 10 with ds size: 22135 total elapsed time 4.499s
+pref_round_size=22135
+ finished prefilling round 11 with ds size: 22662 total elapsed time 4.909s
+pref_round_size=22662
+ finished prefilling round 12 with ds size: 23264 total elapsed time 5.32s
+pref_round_size=23264
+ finished prefilling round 13 with ds size: 23705 total elapsed time 5.725s
+pref_round_size=23705
+ finished prefilling round 14 with ds size: 24077 total elapsed time 6.129s
+pref_round_size=24077
+ finished prefilling round 15 with ds size: 24269 total elapsed time 6.537s
+pref_round_size=24269
+finished prefilling to size 24504 for expected size 25000 keysum=614672032, performing 183139 updates; total_prefilling_elapsed_ms=400 ms)
+pref_size=24504
+pref_millis=400
+prefill_elapsed_ms=6959
+14pad_fat_node_tIxPvE_object_size=64
+14pad_fat_node_tIxPvE_allocated_count=174876
+14pad_fat_node_tIxPvE_allocated_size=11.1921MB
+14pad_fat_node_tIxPvE_get_from_pool=0
+14pad_fat_node_tIxPvE_deallocated=125865
+14pad_fat_node_tIxPvE_limbo_count=0
+14pad_fat_node_tIxPvE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=121
+
+15pad_fat_block_tIxE_object_size=32128
+15pad_fat_block_tIxE_allocated_count=70378
+15pad_fat_block_tIxE_allocated_size=2261.1MB
+15pad_fat_block_tIxE_get_from_pool=0
+15pad_fat_block_tIxE_deallocated=22326
+15pad_fat_block_tIxE_limbo_count=0
+15pad_fat_block_tIxE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=0
+
+22pad_fat_leaf_version_tIxE_object_size=40
+22pad_fat_leaf_version_tIxE_allocated_count=116584
+22pad_fat_leaf_version_tIxE_allocated_size=4.66336MB
+22pad_fat_leaf_version_tIxE_get_from_pool=0
+22pad_fat_leaf_version_tIxE_deallocated=24800
+22pad_fat_leaf_version_tIxE_limbo_count=0
+22pad_fat_leaf_version_tIxE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=0
+
+14pad_fat_info_tIxPvE_object_size=64
+14pad_fat_info_tIxPvE_allocated_count=91782
+14pad_fat_info_tIxPvE_allocated_size=5.87405MB
+14pad_fat_info_tIxPvE_get_from_pool=0
+14pad_fat_info_tIxPvE_deallocated=91782
+14pad_fat_info_tIxPvE_limbo_count=0
+14pad_fat_info_tIxPvE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=0
+terminate called after throwing an instance of 'std::bad_alloc'
+  what():  std::bad_alloc
+timeout: the monitored command dumped core

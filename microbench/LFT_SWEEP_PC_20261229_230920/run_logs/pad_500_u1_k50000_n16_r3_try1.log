@@ -1,0 +1,123 @@
+server_clock=rdtsc
+REALTIME_MAIN_START_PERF_FORMAT=23828.77568075
+REALTIME_MAIN_START_GET_SERVER_CLOCK=33497486339226
+binary=LFT_SWEEP_PC_20261229_230920/bin/pad_500
+DS_TYPENAME=PAD_LFT_Augmented_Fatnode
+FIND_FUNC=FIND_FUNC
+INSERT_FUNC=insertIfAbsent
+ERASE_FUNC=ERASE_FUNC
+RQ_FUNC=RQ_FUNC
+RECLAIM=reclaimer_debra
+ALLOC=allocator_new
+POOL=pool_none
+MAX_THREADS_POW2=512
+CPU_FREQ_GHZ=2.1
+MILLIS_TO_RUN=3000
+INS_FRAC=1
+DEL_FRAC=1
+RQ=0
+RANK=0
+SELECT=0
+RQSIZE=0
+MAXKEY=50000
+IS_SPARSE=0
+PREFILL_THREADS=12
+DESIRED_PREFILL_SIZE=-1
+TOTAL_THREADS=16
+WORK_THREADS=16
+RQ_THREADS=0
+distribution=0
+ZIPF_PARAM=0
+QUERY_TEST_TYPE=-rq
+INS_DEL_FRAC=1.0 1.0
+PREFILL_TYPE=PREFILL_MIXED
+PREFILL_HYBRID_MIN_MS=1000
+PREFILL_HYBRID_MAX_MS=300000
+sizes: node=64 descriptor=64
+ACTUAL_THREAD_BINDINGS=-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+
+
+Info: prefilling using UPDATES (ins & del).
+ finished prefilling round 0 with ds size: 2741 total elapsed time 0.433s
+pref_round_size=2741
+ finished prefilling round 1 with ds size: 6017 total elapsed time 0.838s
+pref_round_size=6017
+ finished prefilling round 2 with ds size: 8687 total elapsed time 1.248s
+pref_round_size=8687
+ finished prefilling round 3 with ds size: 11192 total elapsed time 1.651s
+pref_round_size=11192
+ finished prefilling round 4 with ds size: 13464 total elapsed time 2.053s
+pref_round_size=13464
+ finished prefilling round 5 with ds size: 15451 total elapsed time 2.456s
+pref_round_size=15451
+ finished prefilling round 6 with ds size: 17190 total elapsed time 2.859s
+pref_round_size=17190
+ finished prefilling round 7 with ds size: 18656 total elapsed time 3.263s
+pref_round_size=18656
+ finished prefilling round 8 with ds size: 19863 total elapsed time 3.667s
+pref_round_size=19863
+ finished prefilling round 9 with ds size: 20920 total elapsed time 4.073s
+pref_round_size=20920
+ finished prefilling round 10 with ds size: 21857 total elapsed time 4.483s
+pref_round_size=21857
+ finished prefilling round 11 with ds size: 22590 total elapsed time 4.893s
+pref_round_size=22590
+ finished prefilling round 12 with ds size: 23064 total elapsed time 5.299s
+pref_round_size=23064
+ finished prefilling round 13 with ds size: 23498 total elapsed time 5.704s
+pref_round_size=23498
+ finished prefilling round 14 with ds size: 23860 total elapsed time 6.11s
+pref_round_size=23860
+ finished prefilling round 15 with ds size: 24161 total elapsed time 6.522s
+pref_round_size=24161
+ finished prefilling round 16 with ds size: 24281 total elapsed time 6.931s
+pref_round_size=24281
+ finished prefilling round 17 with ds size: 24442 total elapsed time 7.335s
+pref_round_size=24442
+finished prefilling to size 24662 for expected size 25000 keysum=618924470, performing 203637 updates; total_prefilling_elapsed_ms=400 ms)
+pref_size=24662
+pref_millis=400
+prefill_elapsed_ms=7763
+14pad_fat_node_tIxPvE_object_size=64
+14pad_fat_node_tIxPvE_allocated_count=190563
+14pad_fat_node_tIxPvE_allocated_size=12.196MB
+14pad_fat_node_tIxPvE_get_from_pool=0
+14pad_fat_node_tIxPvE_deallocated=141236
+14pad_fat_node_tIxPvE_limbo_count=0
+14pad_fat_node_tIxPvE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=134
+
+15pad_fat_block_tIxE_object_size=32128
+15pad_fat_block_tIxE_allocated_count=76917
+15pad_fat_block_tIxE_allocated_size=2471.19MB
+15pad_fat_block_tIxE_get_from_pool=0
+15pad_fat_block_tIxE_deallocated=25950
+15pad_fat_block_tIxE_limbo_count=0
+15pad_fat_block_tIxE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=0
+
+22pad_fat_leaf_version_tIxE_object_size=40
+22pad_fat_leaf_version_tIxE_allocated_count=127042
+22pad_fat_leaf_version_tIxE_allocated_size=5.08168MB
+22pad_fat_leaf_version_tIxE_get_from_pool=0
+22pad_fat_leaf_version_tIxE_deallocated=29648
+22pad_fat_leaf_version_tIxE_limbo_count=0
+22pad_fat_leaf_version_tIxE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=0
+
+14pad_fat_info_tIxPvE_object_size=64
+14pad_fat_info_tIxPvE_allocated_count=102069
+14pad_fat_info_tIxPvE_allocated_size=6.53242MB
+14pad_fat_info_tIxPvE_get_from_pool=0
+14pad_fat_info_tIxPvE_deallocated=102069
+14pad_fat_info_tIxPvE_limbo_count=0
+14pad_fat_info_tIxPvE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=0
+terminate called after throwing an instance of 'std::bad_alloc'
+  what():  std::bad_alloc
+terminate called recursively
+timeout: the monitored command dumped core

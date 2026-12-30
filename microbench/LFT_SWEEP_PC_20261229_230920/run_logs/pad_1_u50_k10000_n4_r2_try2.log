@@ -1,0 +1,127 @@
+server_clock=rdtsc
+REALTIME_MAIN_START_PERF_FORMAT=18590.87993803
+REALTIME_MAIN_START_GET_SERVER_CLOCK=26026620262027
+binary=LFT_SWEEP_PC_20261229_230920/bin/pad_1
+DS_TYPENAME=PAD_LFT_Augmented_Fatnode
+FIND_FUNC=FIND_FUNC
+INSERT_FUNC=insertIfAbsent
+ERASE_FUNC=ERASE_FUNC
+RQ_FUNC=RQ_FUNC
+RECLAIM=reclaimer_debra
+ALLOC=allocator_new
+POOL=pool_none
+MAX_THREADS_POW2=512
+CPU_FREQ_GHZ=2.1
+MILLIS_TO_RUN=3000
+INS_FRAC=50
+DEL_FRAC=50
+RQ=0
+RANK=0
+SELECT=0
+RQSIZE=0
+MAXKEY=10000
+IS_SPARSE=0
+PREFILL_THREADS=12
+DESIRED_PREFILL_SIZE=-1
+TOTAL_THREADS=4
+WORK_THREADS=4
+RQ_THREADS=0
+distribution=0
+ZIPF_PARAM=0
+QUERY_TEST_TYPE=-rq
+INS_DEL_FRAC=50.0 50.0
+PREFILL_TYPE=PREFILL_MIXED
+PREFILL_HYBRID_MIN_MS=1000
+PREFILL_HYBRID_MAX_MS=300000
+sizes: node=64 descriptor=64
+ACTUAL_THREAD_BINDINGS=-1,-1,-1,-1
+
+
+Info: prefilling using UPDATES (ins & del).
+finished prefilling to size 4951 for expected size 5000 keysum=24879250, performing 67893 updates; total_prefilling_elapsed_ms=400 ms)
+pref_size=4951
+pref_millis=400
+prefill_elapsed_ms=424
+14pad_fat_node_tIxPvE_object_size=64
+14pad_fat_node_tIxPvE_allocated_count=58656
+14pad_fat_node_tIxPvE_allocated_size=3.75398MB
+14pad_fat_node_tIxPvE_get_from_pool=0
+14pad_fat_node_tIxPvE_deallocated=48751
+14pad_fat_node_tIxPvE_limbo_count=0
+14pad_fat_node_tIxPvE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=177
+
+15pad_fat_block_tIxE_object_size=192
+15pad_fat_block_tIxE_allocated_count=1200696
+15pad_fat_block_tIxE_allocated_size=230.534MB
+15pad_fat_block_tIxE_get_from_pool=0
+15pad_fat_block_tIxE_deallocated=1195029
+15pad_fat_block_tIxE_limbo_count=0
+15pad_fat_block_tIxE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=0
+
+22pad_fat_leaf_version_tIxE_object_size=40
+22pad_fat_leaf_version_tIxE_allocated_count=39104
+22pad_fat_leaf_version_tIxE_allocated_size=1.56416MB
+22pad_fat_leaf_version_tIxE_get_from_pool=0
+22pad_fat_leaf_version_tIxE_deallocated=32700
+22pad_fat_leaf_version_tIxE_limbo_count=0
+22pad_fat_leaf_version_tIxE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=0
+
+14pad_fat_info_tIxPvE_object_size=64
+14pad_fat_info_tIxPvE_allocated_count=34114
+14pad_fat_info_tIxPvE_allocated_size=2.1833MB
+14pad_fat_info_tIxPvE_get_from_pool=0
+14pad_fat_info_tIxPvE_deallocated=34114
+14pad_fat_info_tIxPvE_limbo_count=0
+14pad_fat_info_tIxPvE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=0
+
+main thread: starting timer...
+
+###############################################################################
+################################ BEGIN RUNNING ################################
+###############################################################################
+
+REALTIME_START_PERF_FORMAT=18590.564325539
+REALTIME_START_GET_SERVER_CLOCK=26027299647042
+REALTIME_END_PERF_FORMAT=18593.564474306
+REALTIME_END_GET_SERVER_CLOCK=26031578715422
+
+###############################################################################
+################################## TIME IS UP #################################
+###############################################################################
+
+joining threads...
+###############################################################################
+################################# END RUNNING #################################
+###############################################################################
+
+3.1s
+PRODUCING OUTPUT
+14pad_fat_node_tIxPvE_object_size=64
+14pad_fat_node_tIxPvE_allocated_count=792303
+14pad_fat_node_tIxPvE_allocated_size=50.7074MB
+14pad_fat_node_tIxPvE_get_from_pool=0
+14pad_fat_node_tIxPvE_deallocated=782332
+14pad_fat_node_tIxPvE_limbo_count=0
+14pad_fat_node_tIxPvE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=4941
+
+15pad_fat_block_tIxE_object_size=192
+15pad_fat_block_tIxE_allocated_count=18032798
+15pad_fat_block_tIxE_allocated_size=3462.3MB
+15pad_fat_block_tIxE_get_from_pool=0
+15pad_fat_block_tIxE_deallocated=18026754
+15pad_fat_block_tIxE_limbo_count=0
+15pad_fat_block_tIxE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=0
+REALTIME_MAIN_END_PERF_FORMAT=18593.695588558
+REALTIME_MAIN_END_GET_SERVER_CLOCK=26031765721754

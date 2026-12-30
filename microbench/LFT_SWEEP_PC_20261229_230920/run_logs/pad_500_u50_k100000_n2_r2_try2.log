@@ -1,0 +1,97 @@
+server_clock=rdtsc
+REALTIME_MAIN_START_PERF_FORMAT=21047.37630649
+REALTIME_MAIN_START_GET_SERVER_CLOCK=29530930834016
+binary=LFT_SWEEP_PC_20261229_230920/bin/pad_500
+DS_TYPENAME=PAD_LFT_Augmented_Fatnode
+FIND_FUNC=FIND_FUNC
+INSERT_FUNC=insertIfAbsent
+ERASE_FUNC=ERASE_FUNC
+RQ_FUNC=RQ_FUNC
+RECLAIM=reclaimer_debra
+ALLOC=allocator_new
+POOL=pool_none
+MAX_THREADS_POW2=512
+CPU_FREQ_GHZ=2.1
+MILLIS_TO_RUN=3000
+INS_FRAC=50
+DEL_FRAC=50
+RQ=0
+RANK=0
+SELECT=0
+RQSIZE=0
+MAXKEY=100000
+IS_SPARSE=0
+PREFILL_THREADS=12
+DESIRED_PREFILL_SIZE=-1
+TOTAL_THREADS=2
+WORK_THREADS=2
+RQ_THREADS=0
+distribution=0
+ZIPF_PARAM=0
+QUERY_TEST_TYPE=-rq
+INS_DEL_FRAC=50.0 50.0
+PREFILL_TYPE=PREFILL_MIXED
+PREFILL_HYBRID_MIN_MS=1000
+PREFILL_HYBRID_MAX_MS=300000
+sizes: node=64 descriptor=64
+ACTUAL_THREAD_BINDINGS=-1,-1
+
+
+Info: prefilling using UPDATES (ins & del).
+ finished prefilling round 0 with ds size: 3691 total elapsed time 0.404s
+pref_round_size=3691
+ finished prefilling round 1 with ds size: 7489 total elapsed time 0.812s
+pref_round_size=7489
+ finished prefilling round 2 with ds size: 11008 total elapsed time 1.221s
+pref_round_size=11008
+ finished prefilling round 3 with ds size: 14378 total elapsed time 1.633s
+pref_round_size=14378
+ finished prefilling round 4 with ds size: 17564 total elapsed time 2.047s
+pref_round_size=17564
+ finished prefilling round 5 with ds size: 20046 total elapsed time 2.451s
+pref_round_size=20046
+ finished prefilling round 6 with ds size: 22272 total elapsed time 2.855s
+pref_round_size=22272
+ finished prefilling round 7 with ds size: 24612 total elapsed time 3.258s
+pref_round_size=24612
+ finished prefilling round 8 with ds size: 26674 total elapsed time 3.661s
+pref_round_size=26674
+ finished prefilling round 9 with ds size: 28422 total elapsed time 4.064s
+pref_round_size=28422
+ finished prefilling round 10 with ds size: 29988 total elapsed time 4.469s
+pref_round_size=29988
+ finished prefilling round 11 with ds size: 32182 total elapsed time 4.881s
+pref_round_size=32182
+ finished prefilling round 12 with ds size: 34198 total elapsed time 5.29s
+pref_round_size=34198
+ finished prefilling round 13 with ds size: 36191 total elapsed time 5.703s
+pref_round_size=36191
+ finished prefilling round 14 with ds size: 37838 total elapsed time 6.117s
+pref_round_size=37838
+ finished prefilling round 15 with ds size: 39316 total elapsed time 6.52s
+pref_round_size=39316
+ finished prefilling round 16 with ds size: 40819 total elapsed time 6.931s
+pref_round_size=40819
+ finished prefilling round 17 with ds size: 41949 total elapsed time 7.341s
+pref_round_size=41949
+ finished prefilling round 18 with ds size: 42929 total elapsed time 7.751s
+pref_round_size=42929
+ finished prefilling round 19 with ds size: 43890 total elapsed time 8.16s
+pref_round_size=43890
+ finished prefilling round 20 with ds size: 44560 total elapsed time 8.575s
+pref_round_size=44560
+ finished prefilling round 21 with ds size: 45409 total elapsed time 8.981s
+pref_round_size=45409
+ finished prefilling round 22 with ds size: 45983 total elapsed time 9.395s
+pref_round_size=45983
+ finished prefilling round 23 with ds size: 46540 total elapsed time 9.802s
+pref_round_size=46540
+ finished prefilling round 24 with ds size: 47061 total elapsed time 10.216s
+pref_round_size=47061
+ finished prefilling round 25 with ds size: 47580 total elapsed time 10.622s
+pref_round_size=47580
+ finished prefilling round 26 with ds size: 48030 total elapsed time 11.026s
+pref_round_size=48030
+terminate called recursively
+terminate called recursively
+timeout: the monitored command dumped core

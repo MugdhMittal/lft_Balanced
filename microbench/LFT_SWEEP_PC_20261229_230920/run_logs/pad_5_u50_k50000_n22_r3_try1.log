@@ -1,0 +1,284 @@
+server_clock=rdtsc
+REALTIME_MAIN_START_PERF_FORMAT=29892.852128188
+REALTIME_MAIN_START_GET_SERVER_CLOCK=42147583471542
+binary=LFT_SWEEP_PC_20261229_230920/bin/pad_5
+DS_TYPENAME=PAD_LFT_Augmented_Fatnode
+FIND_FUNC=FIND_FUNC
+INSERT_FUNC=insertIfAbsent
+ERASE_FUNC=ERASE_FUNC
+RQ_FUNC=RQ_FUNC
+RECLAIM=reclaimer_debra
+ALLOC=allocator_new
+POOL=pool_none
+MAX_THREADS_POW2=512
+CPU_FREQ_GHZ=2.1
+MILLIS_TO_RUN=3000
+INS_FRAC=50
+DEL_FRAC=50
+RQ=0
+RANK=0
+SELECT=0
+RQSIZE=0
+MAXKEY=50000
+IS_SPARSE=0
+PREFILL_THREADS=12
+DESIRED_PREFILL_SIZE=-1
+TOTAL_THREADS=22
+WORK_THREADS=22
+RQ_THREADS=0
+distribution=0
+ZIPF_PARAM=0
+QUERY_TEST_TYPE=-rq
+INS_DEL_FRAC=50.0 50.0
+PREFILL_TYPE=PREFILL_MIXED
+PREFILL_HYBRID_MIN_MS=1000
+PREFILL_HYBRID_MAX_MS=300000
+sizes: node=64 descriptor=64
+ACTUAL_THREAD_BINDINGS=-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1
+
+
+Info: prefilling using UPDATES (ins & del).
+ finished prefilling round 0 with ds size: 20059 total elapsed time 0.403s
+pref_round_size=20059
+finished prefilling to size 24879 for expected size 25000 keysum=622647431, performing 267117 updates; total_prefilling_elapsed_ms=400 ms)
+pref_size=24879
+pref_millis=400
+prefill_elapsed_ms=831
+14pad_fat_node_tIxPvE_object_size=64
+14pad_fat_node_tIxPvE_allocated_count=237576
+14pad_fat_node_tIxPvE_allocated_size=15.2049MB
+14pad_fat_node_tIxPvE_get_from_pool=0
+14pad_fat_node_tIxPvE_deallocated=187815
+14pad_fat_node_tIxPvE_limbo_count=0
+14pad_fat_node_tIxPvE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=219
+
+15pad_fat_block_tIxE_object_size=448
+15pad_fat_block_tIxE_allocated_count=1343319
+15pad_fat_block_tIxE_allocated_size=601.807MB
+15pad_fat_block_tIxE_get_from_pool=0
+15pad_fat_block_tIxE_deallocated=1315597
+15pad_fat_block_tIxE_limbo_count=0
+15pad_fat_block_tIxE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=0
+
+22pad_fat_leaf_version_tIxE_object_size=40
+22pad_fat_leaf_version_tIxE_allocated_count=158384
+22pad_fat_leaf_version_tIxE_allocated_size=6.33536MB
+22pad_fat_leaf_version_tIxE_get_from_pool=0
+22pad_fat_leaf_version_tIxE_deallocated=127021
+22pad_fat_leaf_version_tIxE_limbo_count=0
+22pad_fat_leaf_version_tIxE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=0
+
+14pad_fat_info_tIxPvE_object_size=64
+14pad_fat_info_tIxPvE_allocated_count=133445
+14pad_fat_info_tIxPvE_allocated_size=8.54048MB
+14pad_fat_info_tIxPvE_get_from_pool=0
+14pad_fat_info_tIxPvE_deallocated=133445
+14pad_fat_info_tIxPvE_limbo_count=0
+14pad_fat_info_tIxPvE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=0
+
+main thread: starting timer...
+
+###############################################################################
+################################ BEGIN RUNNING ################################
+###############################################################################
+
+REALTIME_START_PERF_FORMAT=29893.760222561
+REALTIME_START_GET_SERVER_CLOCK=42148878670256
+REALTIME_END_PERF_FORMAT=29896.762794090
+REALTIME_END_GET_SERVER_CLOCK=42153161191264
+
+###############################################################################
+################################## TIME IS UP #################################
+###############################################################################
+
+joining threads...
+###############################################################################
+################################# END RUNNING #################################
+###############################################################################
+
+3.102s
+PRODUCING OUTPUT
+14pad_fat_node_tIxPvE_object_size=64
+14pad_fat_node_tIxPvE_allocated_count=2236965
+14pad_fat_node_tIxPvE_allocated_size=143.166MB
+14pad_fat_node_tIxPvE_get_from_pool=0
+14pad_fat_node_tIxPvE_deallocated=2186624
+14pad_fat_node_tIxPvE_limbo_count=0
+14pad_fat_node_tIxPvE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=1646
+
+15pad_fat_block_tIxE_object_size=448
+15pad_fat_block_tIxE_allocated_count=16352726
+15pad_fat_block_tIxE_allocated_size=7326.02MB
+15pad_fat_block_tIxE_get_from_pool=0
+15pad_fat_block_tIxE_deallocated=16321644
+15pad_fat_block_tIxE_limbo_count=0
+15pad_fat_block_tIxE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=0
+
+22pad_fat_leaf_version_tIxE_object_size=40
+22pad_fat_leaf_version_tIxE_allocated_count=1491310
+22pad_fat_leaf_version_tIxE_allocated_size=59.6524MB
+22pad_fat_leaf_version_tIxE_get_from_pool=0
+22pad_fat_leaf_version_tIxE_deallocated=1453436
+22pad_fat_leaf_version_tIxE_limbo_count=0
+22pad_fat_leaf_version_tIxE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=0
+
+14pad_fat_info_tIxPvE_object_size=64
+14pad_fat_info_tIxPvE_allocated_count=1466001
+14pad_fat_info_tIxPvE_allocated_size=93.8241MB
+14pad_fat_info_tIxPvE_get_from_pool=0
+14pad_fat_info_tIxPvE_deallocated=1466001
+14pad_fat_info_tIxPvE_limbo_count=0
+14pad_fat_info_tIxPvE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=0
+
+
+log_histogram_of_none_limbo_reclamation_event_size_full_data=1:0 2:0 4:0 8:0 16:0 32:0 64:6 128:2 256:0 512:7
+    (2^06, 2^07]: 6
+    (2^07, 2^08]: 2
+    (2^08, 2^09]: 0
+    (2^09, 2^10]: 7
+sum_limbo_reclamation_event_size_total=6512
+count_limbo_reclamation_event_size_by_thread=2 2 0 0 0 2 2 0 2 2 0 3
+count_limbo_reclamation_event_size_total=15
+sum_limbo_reclamation_event_count_total=121444
+sum_limbo_object_frees_total=16359532
+first_thread_announced_epoch_by_thread=3290 3292 3292 3292 3292 3292 3292 3292 3292 3292 3292 3292 3292 3292 3292 3292 3292 3292 3292 3292 3292 3292
+sum_rebalance_at_depth_by_index=
+sum_num_inserts_by_thread=59936 60750 58647 60436 61955 61298 61209 62783 61405 60149 60805 59933 61169 61687 62132 57809 60579 60199 60131 61031 60626 58238
+sum_num_inserts_total=1332907
+sum_num_deletes_by_thread=59964 61085 58447 60127 61489 61622 61072 62332 61342 59965 60630 60550 60973 61221 61853 57941 60992 60474 60384 60530 60806 58196
+sum_num_deletes_total=1331995
+sum_num_searches_by_thread=
+sum_num_searches_total=
+sum_num_rq_by_thread=
+sum_num_rq_total=
+sum_num_rk_by_thread=
+sum_num_rk_total=
+sum_num_sel_by_thread=
+sum_num_sel_total=
+sum_num_operations_by_thread=
+average_num_operations_total=
+stdev_num_operations_total=
+sum_num_operations_total=
+min_num_operations_total=
+max_num_operations_total=
+first_time_thread_terminate_by_thread=3002639 3002630 3002745 3002577 3002612 3002621 3002918 3003113 3002572 3002606 3002579 3002574 3002572 3002574 3002572 3002574 3002866 3002572 3002598 3002693 3002713 3002603
+min_time_thread_terminate_total=3002572
+max_time_thread_terminate_total=3003113
+first_time_thread_start_by_thread=4 4 4 27 4 4 4 4 4 4 4 465 4 4 4 4 3 4 4 4 4 421
+min_time_thread_start_total=3
+max_time_thread_start_total=465
+sum_duration_all_ops_total=
+
+threads_final_keysum=629914339
+Structural validation OK.
+
+total_find=0
+total_rq=0
+total_ranks=0
+total_selects=0
+total_inserts=1332907
+total_deletes=1331995
+total_updates=2664902
+total_queries=0
+total_ops=2664902
+query_seconds=0
+update_seconds=3.002
+avg_seconds_for_query=-nan
+avg_seconds_for_update=1.1265e-06
+find_throughput=0
+rq_throughput=0
+update_throughput=887708
+query_throughput=0
+total_throughput=887708
+
+
+total find                    : 0
+total rq                      : 0
+total ranks                   : 0
+total selects                 : 0
+total inserts                 : 1332907
+total deletes                 : 1331995
+total updates                 : 2664902
+total queries                 : 0
+total ops                     : 2664902
+find throughput               : 0
+rq throughput                 : 0
+update throughput             : 887708
+query throughput              : 0
+total throughput              : 887708
+
+elapsed milliseconds          : 3002
+napping milliseconds overtime : 100
+
+begin delete ds...
+Avg_nodes_per_propagate=20.9304
+Avg_total_cas_per_propagate=22.2981
+14pad_fat_node_tIxPvE_object_size=64
+14pad_fat_node_tIxPvE_allocated_count=2236965
+14pad_fat_node_tIxPvE_allocated_size=143.166MB
+14pad_fat_node_tIxPvE_get_from_pool=0
+14pad_fat_node_tIxPvE_deallocated=2186624
+14pad_fat_node_tIxPvE_limbo_count=0
+14pad_fat_node_tIxPvE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=1646
+
+15pad_fat_block_tIxE_object_size=448
+15pad_fat_block_tIxE_allocated_count=16352726
+15pad_fat_block_tIxE_allocated_size=7326.02MB
+15pad_fat_block_tIxE_get_from_pool=0
+15pad_fat_block_tIxE_deallocated=16321644
+15pad_fat_block_tIxE_limbo_count=0
+15pad_fat_block_tIxE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=0
+
+22pad_fat_leaf_version_tIxE_object_size=40
+22pad_fat_leaf_version_tIxE_allocated_count=1491310
+22pad_fat_leaf_version_tIxE_allocated_size=59.6524MB
+22pad_fat_leaf_version_tIxE_get_from_pool=0
+22pad_fat_leaf_version_tIxE_deallocated=1453436
+22pad_fat_leaf_version_tIxE_limbo_count=0
+22pad_fat_leaf_version_tIxE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=0
+
+14pad_fat_info_tIxPvE_object_size=64
+14pad_fat_info_tIxPvE_allocated_count=1466001
+14pad_fat_info_tIxPvE_allocated_size=93.8241MB
+14pad_fat_info_tIxPvE_get_from_pool=0
+14pad_fat_info_tIxPvE_deallocated=1466001
+14pad_fat_info_tIxPvE_limbo_count=0
+14pad_fat_info_tIxPvE_limbo_details=0 0 0 0 0 0 0 0 0 
+
+global_epoch_counter=0
+
+recordmanager set destructor started for object type 14pad_fat_node_tIxPvE
+recordmanager set destructor finished for object type 14pad_fat_node_tIxPvE
+recordmanager set destructor started for object type 15pad_fat_block_tIxE
+recordmanager set destructor finished for object type 15pad_fat_block_tIxE
+recordmanager set destructor started for object type 22pad_fat_leaf_version_tIxE
+recordmanager set destructor finished for object type 22pad_fat_leaf_version_tIxE
+recordmanager set destructor started for object type 14pad_fat_info_tIxPvE
+recordmanager set destructor finished for object type 14pad_fat_info_tIxPvE
+end delete ds.
+garbage=0
+total_execution_walltime=4.003s
+REALTIME_MAIN_END_PERF_FORMAT=29896.907470855
+REALTIME_MAIN_END_GET_SERVER_CLOCK=42153367541934
